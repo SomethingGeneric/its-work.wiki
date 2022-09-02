@@ -1,1 +1,1 @@
-Notes from ITS
+Moving to GH pages 
